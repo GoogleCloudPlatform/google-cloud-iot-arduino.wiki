@@ -26,11 +26,11 @@ Abort called
 
 To fix this error you must:
 
-1. You need to enable all ciphers to connect
+1. Enable all ciphers to connect
 
 >  To enable all ciphers in Arduino go to Tools -> SSL Support -> All SSL Ciphers 
 
-2. You need to modify the memory allocated to BearSSL
+2. Modify the memory allocated to BearSSL
 
 
 
